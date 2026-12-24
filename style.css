@@ -28,7 +28,7 @@ footer{max-width:760px;margin:0 auto;padding:16px 20px;color:var(--gri);font-siz
 .magaza{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;border-radius:12px;padding:10px 20px;text-decoration:none;border:1px solid rgba(255,255,255,.4)}
 .magaza span{display:flex;flex-direction:column;text-align:left;font-size:20px;font-weight:600;line-height:1.1}
 .magaza small{font-size:12px;font-weight:400}
-.magaza.yakinda{opacity:.85;cursor:default}
+.magaza:hover{border-color:#fff;background:#111}
 .tanitim .hero .not{font-size:13px;color:#b4c4da;margin-top:12px}
 .ekranlar{background:var(--gece);padding:0 0 32px}
 .serit{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;max-width:1240px;margin:0 auto}
